@@ -1,6 +1,6 @@
 # Awesome-Container-Registry-Integration
 
-# Top Cloud Cost & Usage Management Ecosystem
+## Top Cloud Cost & Usage Management Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on FinOps, Multi-Cloud Spend Visibility, Kubernetes Cost Allocation & Automated Cloud Optimization*  
