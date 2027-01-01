@@ -1,6 +1,17 @@
-# Awesome-Container-Registry-Integration
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Container Registry Integration — Curated SaaS & Open-Source OCI Registry Ecosystem" width="100%"/>
+</p>
 
-## Top Container Registry Integration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Container-Registry-Integration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Container-Registry-Integration?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🐳 Awesome Container Registry Integration
+
+## 🚀 Top Container Registry & OCI Artifact Integration Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on OCI Artifact Storage, Image Distribution, Vulnerability Scanning, Cosign Signing & Registry Mirroring*  
@@ -14,17 +25,20 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📚 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Container Registries](#️-saas--hosted-container-registries)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global container registry and artifact management market is estimated at **$1.8B–$2.5B+ annually** (part of the broader $15B+ DevSecOps & cloud-native infrastructure market), growing at >20% CAGR driven by Kubernetes adoption and software supply-chain security mandates. The market is **moderately fragmented with strong hyperscaler gravity**: cloud providers (AWS, Google, Microsoft) dominate production workloads via native IAM/billing integration, while independent DevSecOps leaders (JFrog, Docker, GitLab, Sonatype) compete on multi-cloud portability, vulnerability scanning, and universal binary support.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Container Registries
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -39,7 +53,7 @@ The global container registry and artifact management market is estimated at **$
 | **[Sonatype Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository)** | Enterprise repository manager supporting private Docker/OCI registries, proxy caching, software supply chain firewall policies, and SBOM governance. | `$120/user/yr` (`~$10/user/mo` Pro) | Free OSS self-hosted edition; `14-day free trial` for Pro | `$200M+ ARR` |
 | **[Docker Hub](https://hub.docker.com)** | Industry-standard cloud-hosted container registry providing official base images, automated builds, vulnerability scanning (Docker Scout), and team access controls. | `$9/user/mo` (Pro) | Unlimited public repos, 1 private repo, `200 pulls/6 hrs` (authenticated) | `$100M+ ARR` |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Gitea / Forgejo Container Registry](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
   Lightweight self-hosted open-source Git forge with a built-in OCI container and Helm package registry tightly coupled with CI/CD Actions.
@@ -110,7 +124,7 @@ The global container registry and artifact management market is estimated at **$
 
 **Frameworks for building custom systems**: Combine **Harbor** or **Project Zot** (self-hosted OCI registry) with **Trivy** (vulnerability scanning), **Cosign** (supply-chain signing), **Dragonfly / Spegel** (P2P cluster distribution), and **Skopeo / Regsync** (cross-registry mirroring) for a secure, end-to-end open-source container registry stack.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -119,7 +133,7 @@ The global container registry and artifact management market is estimated at **$
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Container registries store executable workloads and sensitive proprietary source layers; always enforce TLS encryption, fine-grained RBAC, immutable image tags, and cryptographic signature verification (Cosign/Notary) before deploying images to production.
@@ -127,5 +141,19 @@ Star the repo if you find it useful!
 
 ---
 
-**Made for DevOps engineers, platform teams, SREs, and open-source builders.**  
+**Made for DevOps engineers, platform teams, SREs, and open-source builders.**
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Container-Registry-Integration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Container-Registry-Integration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Container Registry Integration**! If this curated guide helped you evaluate container registries, OCI artifact tools, or supply-chain security solutions, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite tools or updates
+- 📣 **Sharing** it with your DevOps, SRE, and platform engineering teams
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github" alt="Sponsor ishandutta2007" /></a>
 
