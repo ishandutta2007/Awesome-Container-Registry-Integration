@@ -20,37 +20,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global container registry and artifact management market is estimated at **$1.8B–$2.5B+ annually** (part of the broader $15B+ DevSecOps & cloud-native infrastructure market), growing at >20% CAGR driven by Kubernetes adoption and software supply-chain security mandates. The market is **moderately fragmented with strong hyperscaler gravity**: cloud providers (AWS, Google, Microsoft) dominate production workloads via native IAM/billing integration, while independent DevSecOps leaders (JFrog, Docker, GitLab, Sonatype) compete on multi-cloud portability, vulnerability scanning, and universal binary support.
+
 ## SaaS/Hosted Platforms
 
-- **[Elastic Container Registry Integrations](https://elastic.co)**  
-  Observability and security integrations within Elastic Agent and Elastic Cloud that ingest container registry audit logs, image metadata, and vulnerability telemetry.
-
-- **[Docker Hub](https://docker.com)**  
-  Industry-standard cloud-hosted container registry providing official base images, automated builds, vulnerability scanning (Docker Scout), and team access controls.
-
-- **[JFrog Artifactory](https://jfrog.com)**  
-  Universal enterprise artifact and container registry platform supporting Docker, OCI, Helm, and binary packages with Xray security scanning and multi-site replication.
-
-- **[Sonatype Nexus Repository](https://sonatype.com)**  
-  Enterprise repository manager supporting private Docker/OCI registries, proxy caching, software supply chain firewall policies, and SBOM governance.
-
-- **[GitHub Container Registry (GHCR)](https://github.com)**  
-  Native container and OCI artifact registry integrated into GitHub Packages with granular repository permissions, Actions CI/CD integration, and attestation support.
-
-- **[GitLab Container Registry](https://gitlab.com)**  
-  Built-in secure private container registry integrated with GitLab CI/CD pipelines, automated cleanup policies, and dependency proxy caching.
-
-- **[Amazon Elastic Container Registry (AWS ECR)](https://amazon.com)**  
-  Fully managed AWS OCI container registry featuring IAM authentication, cross-region replication, pull-through cache rules, and Amazon Inspector scanning.
-
-- **[Google Artifact Registry](https://google.com)**  
-  Unified Google Cloud artifact management service for Docker images, Helm charts, and language packages with binary authorization and vulnerability scanning.
-
-- **[Azure Container Registry (ACR)](https://microsoft.com)**  
-  Managed OCI registry service on Microsoft Azure offering geo-replication, ACR Tasks automated builds, and Microsoft Defender container scanning.
-
-- **[Red Hat Quay.io](https://quay.io)**  
-  Cloud-hosted container registry featuring continuous Clair security vulnerability scanning, automated image builds, geo-replication, and time-machine rollbacks.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon Elastic Container Registry (AWS ECR)](https://aws.amazon.com/ecr/)** | Fully managed AWS OCI container registry featuring IAM authentication, cross-region replication, pull-through cache rules, and Amazon Inspector scanning. | `$0.10/GB/mo` storage; `$0.09/GB` egress | `500 MB/mo` private storage for 1 year (new AWS accounts); `50 GB/mo` public | `$638B+ rev (Amazon)` |
+| **[Google Artifact Registry](https://cloud.google.com/artifact-registry)** | Unified Google Cloud artifact management service for Docker images, Helm charts, and language packages with binary authorization and vulnerability scanning. | `$0.10/GB/mo` storage; `$0.12/GB` egress | `0.5 GB/mo` storage free forever | `$350B+ rev (Alphabet)` |
+| **[Azure Container Registry (ACR)](https://azure.microsoft.com/en-us/products/container-registry)** | Managed OCI registry service on Microsoft Azure offering geo-replication, ACR Tasks automated builds, and Microsoft Defender container scanning. | `$5/mo` (`$0.167/day` Basic tier, 10 GB) | `$200` Azure credit for 30 days (no permanent free ACR tier) | `$245B+ rev (Microsoft)` |
+| **[Red Hat Quay.io](https://quay.io)** | Cloud-hosted container registry featuring continuous Clair security vulnerability scanning, automated image builds, geo-replication, and time-machine rollbacks. | `$15/mo` (Micro plan, 5 private repos) | Unlimited public repos free forever; `30-day free trial` for private repos | `$6B+ rev (Red Hat)` |
+| **[GitHub Container Registry (GHCR)](https://github.com/features/packages)** | Native container and OCI artifact registry integrated into GitHub Packages with granular repository permissions, Actions CI/CD integration, and attestation support. | `$4/user/mo` (Team plan) | `500 MB` storage & `1 GB/mo` transfer (private); unlimited public | `$2B+ ARR (GitHub)` |
+| **[Elastic Container Registry Integrations](https://www.elastic.co/integrations)** | Observability and security integrations within Elastic Agent and Elastic Cloud that ingest container registry audit logs, image metadata, and vulnerability telemetry. | `$95/mo` (Elastic Cloud Standard) | `14-day free trial` on Elastic Cloud (no permanent free hosted tier) | `$1.4B+ rev (Elastic)` |
+| **[GitLab Container Registry](https://docs.gitlab.com/ee/user/packages/container_registry/)** | Built-in secure private container registry integrated with GitLab CI/CD pipelines, automated cleanup policies, and dependency proxy caching. | `$29/user/mo` (Premium) | `5 GB` storage & `10 GB/mo` transfer per namespace (Free tier) | `$759M+ rev` |
+| **[JFrog Artifactory](https://jfrog.com/artifactory/)** | Universal enterprise artifact and container registry platform supporting Docker, OCI, Helm, and binary packages with Xray security scanning and multi-site replication. | `$150/mo` (Pro X Cloud) | `2 GB` storage / `5 GB` transfer free forever; `14-day free trial` on Pro | `$428M+ rev` |
+| **[Sonatype Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository)** | Enterprise repository manager supporting private Docker/OCI registries, proxy caching, software supply chain firewall policies, and SBOM governance. | `$120/user/yr` (`~$10/user/mo` Pro) | Free OSS self-hosted edition; `14-day free trial` for Pro | `$200M+ ARR` |
+| **[Docker Hub](https://hub.docker.com)** | Industry-standard cloud-hosted container registry providing official base images, automated builds, vulnerability scanning (Docker Scout), and team access controls. | `$9/user/mo` (Pro) | Unlimited public repos, 1 private repo, `200 pulls/6 hrs` (authenticated) | `$100M+ ARR` |
 
 ## Open-Source GitHub Projects
 
